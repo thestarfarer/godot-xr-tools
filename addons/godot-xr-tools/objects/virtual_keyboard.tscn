@@ -22,7 +22,7 @@ size = Vector3(1.5, 0.75, 0.02)
 [node name="VirtualKeyboard" instance=ExtResource("1")]
 screen_size = Vector2(1.5, 0.75)
 scene = ExtResource("2")
-viewport_size = Vector2(400, 200)
+viewport_size = Vector2(800, 400)
 update_mode = 2
 throttle_fps = 15.0
 transparent = 0
@@ -30,7 +30,7 @@ unshaded = true
 
 [node name="Viewport" parent="." index="0"]
 transparent_bg = false
-size = Vector2i(400, 200)
+size = Vector2i(800, 400)
 
 [node name="Screen" parent="." index="1"]
 mesh = SubResource("QuadMesh_iets3")
@@ -38,7 +38,7 @@ surface_material_override/0 = SubResource("StandardMaterial3D_kjc12")
 
 [node name="StaticBody3D" parent="." index="2"]
 screen_size = Vector2(1.5, 0.75)
-viewport_size = Vector2(400, 200)
+viewport_size = Vector2(800, 400)
 
 [node name="CollisionShape3D" parent="StaticBody3D" index="0"]
 shape = SubResource("BoxShape3D_twvoe")

@@ -138,6 +138,7 @@ func _update_key_size() -> void:
 
 func _update_key_text() -> void:
 	_label.text = key_text
+	_label.add_theme_font_size_override("font_size", 32)
 
 
 func _update_highlighted() -> void:
